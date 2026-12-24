@@ -1,0 +1,83 @@
+{
+  "start": "2026-12-01T08:00:00+00:00",
+  "minutes": 240,
+  "seed": 7,
+  "incidents": [
+    {
+      "id": "INC-1",
+      "name": "Primary database outage",
+      "services": {
+        "billing-svc": {
+          "start": "2026-12-01T08:40:00+00:00",
+          "end": "2026-12-01T08:50:00+00:00"
+        },
+        "worker": {
+          "start": "2026-12-01T08:41:00+00:00",
+          "end": "2026-12-01T08:50:00+00:00"
+        },
+        "api-gateway": {
+          "start": "2026-12-01T08:41:00+00:00",
+          "end": "2026-12-01T08:51:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "INC-2",
+      "name": "PDF render service timeouts",
+      "services": {
+        "worker": {
+          "start": "2026-12-01T09:35:00+00:00",
+          "end": "2026-12-01T09:42:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "INC-3",
+      "name": "Bad deploy: missing template variables",
+      "services": {
+        "worker": {
+          "start": "2026-12-01T10:20:00+00:00",
+          "end": "2026-12-01T10:32:00+00:00"
+        },
+        "notify-svc": {
+          "start": "2026-12-01T10:21:00+00:00",
+          "end": "2026-12-01T10:32:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "INC-4",
+      "name": "Gateway upstream 503 burst",
+      "services": {
+        "api-gateway": {
+          "start": "2026-12-01T11:00:00+00:00",
+          "end": "2026-12-01T11:04:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "INC-5",
+      "name": "Notification provider rate limiting",
+      "services": {
+        "notify-svc": {
+          "start": "2026-12-01T11:25:00+00:00",
+          "end": "2026-12-01T11:34:00+00:00"
+        }
+      }
+    },
+    {
+      "id": "INC-6",
+      "name": "Partial payment-processor degradation",
+      "services": {
+        "billing-svc": {
+          "start": "2026-12-01T11:45:00+00:00",
+          "end": "2026-12-01T11:51:00+00:00"
+        }
+      }
+    }
+  ],
+  "benign_surge": {
+    "start": "2026-12-01T09:55:00+00:00",
+    "end": "2026-12-01T10:05:00+00:00"
+  }
+}

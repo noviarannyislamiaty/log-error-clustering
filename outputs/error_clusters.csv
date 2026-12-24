@@ -1,0 +1,6 @@
+sig_id,signature,exc_type,top_frame,count,services,example_message,first_seen,last_seen
+f6117b2429,ConnectionError|repo.py:fetch_batch>db.py:connect,ConnectionError,db.py:connect,62,{'worker': 62},could not connect to db-primary:<NUM> after <NUM> attempts,2026-12-01T08:17:23.441000+00:00,2026-12-01T11:45:07.038000+00:00
+cfc5540a2e,KeyError|pipeline.py:run>transform.py:normalize_row,KeyError,transform.py:normalize_row,54,{'worker': 54},'customer_id',2026-12-01T08:34:41.405000+00:00,2026-12-01T11:58:00.308000+00:00
+9c0c1db2b2,TimeoutError|render.py:export_pdf>http.py:post,TimeoutError,http.py:post,42,{'worker': 42},upstream render-svc timed out after <NUM>s,2026-12-01T09:35:01.237000+00:00,2026-12-01T09:41:42.478000+00:00
+9b188a130a,ZeroDivisionError|pipeline.py:run>metrics.py:ratio,ZeroDivisionError,metrics.py:ratio,8,{'worker': 8},division by zero,2026-12-01T08:20:13.748000+00:00,2026-12-01T11:17:37.399000+00:00
+b54b1ee030,KeyError|main.py:bootstrap>config.py:load,KeyError,config.py:load,4,{'worker': 4},'FEATURE_FLAGS',2026-12-01T10:32:12.526000+00:00,2026-12-01T11:53:32.548000+00:00

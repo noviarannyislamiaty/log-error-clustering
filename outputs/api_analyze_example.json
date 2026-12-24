@@ -1,0 +1,74 @@
+{
+  "status_code": 200,
+  "records": 17761,
+  "templates": 25,
+  "error_clusters": 5,
+  "latency_overall_ms": {
+    "p50": 50.2,
+    "p95": 167.2,
+    "p99": 417.7,
+    "requests": 10380
+  },
+  "incident_summaries": [
+    {
+      "id": "DET-1",
+      "summary": "Between 08:40 and 08:51 UTC (11 min) error rates spiked on 3 services: billing-svc, api-gateway, worker. billing-svc alerted first, which makes it the most likely origin; the other services followed within the correlation window. Error volume: api-gateway 138, billing-svc 72, worker 55. Dominant traceback: ConnectionError at db.py:connect (55x), e.g. \"could not connect to db-primary:<NUM> after <NUM> attempts\". Top error message on api-gateway: \"GET api v1 orders <NUM>\" (83x). Gateway p95 latency rose from 141 ms to 774 ms."
+    },
+    {
+      "id": "DET-2",
+      "summary": "Between 09:35 and 09:42 UTC (7 min) error rates spiked on 1 service: worker. Error volume: worker 42. Dominant traceback: TimeoutError at http.py:post (42x), e.g. \"upstream render-svc timed out after <NUM>s\"."
+    },
+    {
+      "id": "DET-3",
+      "summary": "Between 10:20 and 10:32 UTC (12 min) error rates spiked on 2 services: worker, notify-svc. worker alerted first, which makes it the most likely origin; the other services followed within the correlation window. Error volume: worker 48, notify-svc 27. Dominant traceback: KeyError at transform.py:normalize_row (48x), e.g. \"'customer_id'\". Top error message on notify-svc: \"Template render failed for template <*> missing variable <*>\" (27x)."
+    },
+    {
+      "id": "DET-4",
+      "summary": "Between 11:00 and 11:04 UTC (4 min) error rates spiked on 1 service: api-gateway. Error volume: api-gateway 33. Top error message on api-gateway: \"GET api v1 catalog items page <NUM>\" (10x)."
+    },
+    {
+      "id": "DET-5",
+      "summary": "Between 11:16 and 11:17 UTC (1 min) error rates spiked on 1 service: billing-svc. Error volume: billing-svc 3. Top error message on billing-svc: \"Connection pool exhausted active <NUM> max <NUM>\" (3x)."
+    },
+    {
+      "id": "DET-6",
+      "summary": "Between 11:25 and 11:32 UTC (7 min) error rates spiked on 1 service: notify-svc. Error volume: notify-svc 31. Top error message on notify-svc: \"Provider responded <NUM> for message <UUID> retry_after <NUM>s\" (31x)."
+    },
+    {
+      "id": "DET-7",
+      "summary": "Between 11:44 and 11:50 UTC (6 min) error rates spiked on 2 services: api-gateway, billing-svc. api-gateway alerted first, which makes it the most likely origin; the other services followed within the correlation window. Error volume: billing-svc 15, api-gateway 4. Top error message on billing-svc: \"Charge declined by processor for invoice <NUM> code <*>\" (15x)."
+    }
+  ],
+  "alerts": [
+    {
+      "service": "billing-svc",
+      "start": "2026-12-01T08:40:00+00:00",
+      "end": "2026-12-01T08:50:00+00:00",
+      "minutes": 10,
+      "peak_rate": 0.619,
+      "peak_z": 28.51,
+      "errors": 72,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "api-gateway",
+      "start": "2026-12-01T08:41:00+00:00",
+      "end": "2026-12-01T08:51:00+00:00",
+      "minutes": 10,
+      "peak_rate": 0.3061,
+      "peak_z": 21.54,
+      "errors": 137,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "worker",
+      "start": "2026-12-01T08:41:00+00:00",
+      "end": "2026-12-01T08:50:00+00:00",
+      "minutes": 9,
+      "peak_rate": 0.8333,
+      "peak_z": 29.01,
+      "errors": 55,
+      "baseline_rate": 0.0
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "templates": {
+    "grouping_accuracy": 0.993,
+    "ari": 0.9999,
+    "nmi": 0.9993,
+    "n_pred_templates": 25,
+    "n_true_templates": 26
+  },
+  "traceback_clusters": {
+    "homogeneity": 1.0,
+    "completeness": 1.0,
+    "v_measure": 1.0,
+    "n_pred": 5,
+    "n_true": 5
+  },
+  "spikes": {
+    "alerts": 12,
+    "truth_events": 9,
+    "true_positive_alerts": 10,
+    "false_positive_alerts": 2,
+    "detected_events": 9,
+    "precision": 0.8333,
+    "recall": 1.0,
+    "f1": 0.9091,
+    "mean_delay_min": 0.44,
+    "missed": [],
+    "false_positives": [
+      "billing-svc@2026-12-01T11:16:00+00:00",
+      "api-gateway@2026-12-01T11:44:00+00:00"
+    ]
+  },
+  "incidents": {
+    "detected_incidents": 7,
+    "truth_incidents": 6,
+    "incident_recall": 1.0,
+    "incident_precision": 0.8571,
+    "exact_service_set_rate": 0.8333
+  }
+}

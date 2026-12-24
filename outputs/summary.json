@@ -1,0 +1,572 @@
+{
+  "lines": 19491,
+  "records": 17761,
+  "continuation_lines": 1730,
+  "orphan_lines": 0,
+  "by_format": {
+    "access": 10380,
+    "json": 4951,
+    "pylog": 2430
+  },
+  "templates": 25,
+  "error_clusters": 5,
+  "alerts": [
+    {
+      "service": "billing-svc",
+      "start": "2026-12-01T08:40:00+00:00",
+      "end": "2026-12-01T08:50:00+00:00",
+      "minutes": 10,
+      "peak_rate": 0.619,
+      "peak_z": 28.51,
+      "errors": 72,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "api-gateway",
+      "start": "2026-12-01T08:41:00+00:00",
+      "end": "2026-12-01T08:51:00+00:00",
+      "minutes": 10,
+      "peak_rate": 0.3061,
+      "peak_z": 21.54,
+      "errors": 137,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "worker",
+      "start": "2026-12-01T08:41:00+00:00",
+      "end": "2026-12-01T08:50:00+00:00",
+      "minutes": 9,
+      "peak_rate": 0.8333,
+      "peak_z": 29.01,
+      "errors": 55,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "worker",
+      "start": "2026-12-01T09:35:00+00:00",
+      "end": "2026-12-01T09:42:00+00:00",
+      "minutes": 7,
+      "peak_rate": 0.625,
+      "peak_z": 25.13,
+      "errors": 42,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "worker",
+      "start": "2026-12-01T10:20:00+00:00",
+      "end": "2026-12-01T10:32:00+00:00",
+      "minutes": 12,
+      "peak_rate": 0.7,
+      "peak_z": 22.25,
+      "errors": 48,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "notify-svc",
+      "start": "2026-12-01T10:24:00+00:00",
+      "end": "2026-12-01T10:25:00+00:00",
+      "minutes": 1,
+      "peak_rate": 0.4286,
+      "peak_z": 11.4,
+      "errors": 3,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "notify-svc",
+      "start": "2026-12-01T10:27:00+00:00",
+      "end": "2026-12-01T10:31:00+00:00",
+      "minutes": 4,
+      "peak_rate": 0.625,
+      "peak_z": 17.77,
+      "errors": 13,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "api-gateway",
+      "start": "2026-12-01T11:00:00+00:00",
+      "end": "2026-12-01T11:04:00+00:00",
+      "minutes": 4,
+      "peak_rate": 0.44,
+      "peak_z": 22.11,
+      "errors": 33,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "billing-svc",
+      "start": "2026-12-01T11:16:00+00:00",
+      "end": "2026-12-01T11:17:00+00:00",
+      "minutes": 1,
+      "peak_rate": 0.1875,
+      "peak_z": 7.54,
+      "errors": 3,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "notify-svc",
+      "start": "2026-12-01T11:25:00+00:00",
+      "end": "2026-12-01T11:32:00+00:00",
+      "minutes": 7,
+      "peak_rate": 0.6667,
+      "peak_z": 20.1,
+      "errors": 31,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "api-gateway",
+      "start": "2026-12-01T11:44:00+00:00",
+      "end": "2026-12-01T11:45:00+00:00",
+      "minutes": 1,
+      "peak_rate": 0.0833,
+      "peak_z": 5.03,
+      "errors": 3,
+      "baseline_rate": 0.0
+    },
+    {
+      "service": "billing-svc",
+      "start": "2026-12-01T11:46:00+00:00",
+      "end": "2026-12-01T11:50:00+00:00",
+      "minutes": 4,
+      "peak_rate": 0.5,
+      "peak_z": 15.89,
+      "errors": 14,
+      "baseline_rate": 0.0
+    }
+  ],
+  "incidents": [
+    {
+      "id": "DET-1",
+      "start": "2026-12-01T08:40:00+00:00",
+      "end": "2026-12-01T08:51:00+00:00",
+      "services": [
+        "billing-svc",
+        "api-gateway",
+        "worker"
+      ],
+      "first_service": "billing-svc",
+      "alerts": [
+        {
+          "service": "billing-svc",
+          "start": "2026-12-01T08:40:00+00:00",
+          "end": "2026-12-01T08:50:00+00:00",
+          "minutes": 10,
+          "peak_rate": 0.619,
+          "peak_z": 28.51,
+          "errors": 72,
+          "baseline_rate": 0.0
+        },
+        {
+          "service": "api-gateway",
+          "start": "2026-12-01T08:41:00+00:00",
+          "end": "2026-12-01T08:51:00+00:00",
+          "minutes": 10,
+          "peak_rate": 0.3061,
+          "peak_z": 21.54,
+          "errors": 137,
+          "baseline_rate": 0.0
+        },
+        {
+          "service": "worker",
+          "start": "2026-12-01T08:41:00+00:00",
+          "end": "2026-12-01T08:50:00+00:00",
+          "minutes": 9,
+          "peak_rate": 0.8333,
+          "peak_z": 29.01,
+          "errors": 55,
+          "baseline_rate": 0.0
+        }
+      ]
+    },
+    {
+      "id": "DET-2",
+      "start": "2026-12-01T09:35:00+00:00",
+      "end": "2026-12-01T09:42:00+00:00",
+      "services": [
+        "worker"
+      ],
+      "first_service": "worker",
+      "alerts": [
+        {
+          "service": "worker",
+          "start": "2026-12-01T09:35:00+00:00",
+          "end": "2026-12-01T09:42:00+00:00",
+          "minutes": 7,
+          "peak_rate": 0.625,
+          "peak_z": 25.13,
+          "errors": 42,
+          "baseline_rate": 0.0
+        }
+      ]
+    },
+    {
+      "id": "DET-3",
+      "start": "2026-12-01T10:20:00+00:00",
+      "end": "2026-12-01T10:32:00+00:00",
+      "services": [
+        "worker",
+        "notify-svc"
+      ],
+      "first_service": "worker",
+      "alerts": [
+        {
+          "service": "worker",
+          "start": "2026-12-01T10:20:00+00:00",
+          "end": "2026-12-01T10:32:00+00:00",
+          "minutes": 12,
+          "peak_rate": 0.7,
+          "peak_z": 22.25,
+          "errors": 48,
+          "baseline_rate": 0.0
+        },
+        {
+          "service": "notify-svc",
+          "start": "2026-12-01T10:24:00+00:00",
+          "end": "2026-12-01T10:25:00+00:00",
+          "minutes": 1,
+          "peak_rate": 0.4286,
+          "peak_z": 11.4,
+          "errors": 3,
+          "baseline_rate": 0.0
+        },
+        {
+          "service": "notify-svc",
+          "start": "2026-12-01T10:27:00+00:00",
+          "end": "2026-12-01T10:31:00+00:00",
+          "minutes": 4,
+          "peak_rate": 0.625,
+          "peak_z": 17.77,
+          "errors": 13,
+          "baseline_rate": 0.0
+        }
+      ]
+    },
+    {
+      "id": "DET-4",
+      "start": "2026-12-01T11:00:00+00:00",
+      "end": "2026-12-01T11:04:00+00:00",
+      "services": [
+        "api-gateway"
+      ],
+      "first_service": "api-gateway",
+      "alerts": [
+        {
+          "service": "api-gateway",
+          "start": "2026-12-01T11:00:00+00:00",
+          "end": "2026-12-01T11:04:00+00:00",
+          "minutes": 4,
+          "peak_rate": 0.44,
+          "peak_z": 22.11,
+          "errors": 33,
+          "baseline_rate": 0.0
+        }
+      ]
+    },
+    {
+      "id": "DET-5",
+      "start": "2026-12-01T11:16:00+00:00",
+      "end": "2026-12-01T11:17:00+00:00",
+      "services": [
+        "billing-svc"
+      ],
+      "first_service": "billing-svc",
+      "alerts": [
+        {
+          "service": "billing-svc",
+          "start": "2026-12-01T11:16:00+00:00",
+          "end": "2026-12-01T11:17:00+00:00",
+          "minutes": 1,
+          "peak_rate": 0.1875,
+          "peak_z": 7.54,
+          "errors": 3,
+          "baseline_rate": 0.0
+        }
+      ]
+    },
+    {
+      "id": "DET-6",
+      "start": "2026-12-01T11:25:00+00:00",
+      "end": "2026-12-01T11:32:00+00:00",
+      "services": [
+        "notify-svc"
+      ],
+      "first_service": "notify-svc",
+      "alerts": [
+        {
+          "service": "notify-svc",
+          "start": "2026-12-01T11:25:00+00:00",
+          "end": "2026-12-01T11:32:00+00:00",
+          "minutes": 7,
+          "peak_rate": 0.6667,
+          "peak_z": 20.1,
+          "errors": 31,
+          "baseline_rate": 0.0
+        }
+      ]
+    },
+    {
+      "id": "DET-7",
+      "start": "2026-12-01T11:44:00+00:00",
+      "end": "2026-12-01T11:50:00+00:00",
+      "services": [
+        "api-gateway",
+        "billing-svc"
+      ],
+      "first_service": "api-gateway",
+      "alerts": [
+        {
+          "service": "api-gateway",
+          "start": "2026-12-01T11:44:00+00:00",
+          "end": "2026-12-01T11:45:00+00:00",
+          "minutes": 1,
+          "peak_rate": 0.0833,
+          "peak_z": 5.03,
+          "errors": 3,
+          "baseline_rate": 0.0
+        },
+        {
+          "service": "billing-svc",
+          "start": "2026-12-01T11:46:00+00:00",
+          "end": "2026-12-01T11:50:00+00:00",
+          "minutes": 4,
+          "peak_rate": 0.5,
+          "peak_z": 15.89,
+          "errors": 14,
+          "baseline_rate": 0.0
+        }
+      ]
+    }
+  ],
+  "latency_overall_ms": {
+    "p50": 50.2,
+    "p95": 167.2,
+    "p99": 417.7,
+    "requests": 10380
+  },
+  "top_templates": [
+    {
+      "id": 4,
+      "template": "GET api v1 orders <NUM>",
+      "count": 3160,
+      "services": {
+        "api-gateway": 3160
+      }
+    },
+    {
+      "id": 1,
+      "template": "GET api v1 catalog items page <NUM>",
+      "count": 2098,
+      "services": {
+        "api-gateway": 2098
+      }
+    },
+    {
+      "id": 14,
+      "template": "GET api v1 users <NUM> profile",
+      "count": 1770,
+      "services": {
+        "api-gateway": 1770
+      }
+    },
+    {
+      "id": 2,
+      "template": "POST api v1 orders",
+      "count": 1052,
+      "services": {
+        "api-gateway": 1052
+      }
+    },
+    {
+      "id": 11,
+      "template": "Invoice <NUM> created for account acct-<NUM> amount <NUM> EUR",
+      "count": 988,
+      "services": {
+        "billing-svc": 988
+      }
+    },
+    {
+      "id": 9,
+      "template": "Job <UUID> started queue <*>",
+      "count": 935,
+      "services": {
+        "worker": 935
+      }
+    },
+    {
+      "id": 6,
+      "template": "Job <UUID> finished in <NUM>s",
+      "count": 902,
+      "services": {
+        "worker": 902
+      }
+    },
+    {
+      "id": 17,
+      "template": "Payment <UUID> captured in <NUM>ms",
+      "count": 873,
+      "services": {
+        "billing-svc": 873
+      }
+    },
+    {
+      "id": 3,
+      "template": "GET health",
+      "count": 857,
+      "services": {
+        "api-gateway": 857
+      }
+    },
+    {
+      "id": 8,
+      "template": "PUT api v1 carts <UUID>",
+      "count": 827,
+      "services": {
+        "api-gateway": 827
+      }
+    },
+    {
+      "id": 13,
+      "template": "Email queued for user <NUM> template <*>",
+      "count": 820,
+      "services": {
+        "notify-svc": 820
+      }
+    },
+    {
+      "id": 12,
+      "template": "Push notification sent to device <HEX> in <NUM>ms",
+      "count": 771,
+      "services": {
+        "notify-svc": 771
+      }
+    },
+    {
+      "id": 19,
+      "template": "DELETE api v1 carts <UUID> items <NUM>",
+      "count": 616,
+      "services": {
+        "api-gateway": 616
+      }
+    },
+    {
+      "id": 7,
+      "template": "Webhook delivered to partner <*> status <NUM>",
+      "count": 495,
+      "services": {
+        "billing-svc": 495
+      }
+    },
+    {
+      "id": 10,
+      "template": "Scheduled <NUM> jobs for batch <NUM>",
+      "count": 423,
+      "services": {
+        "worker": 423
+      }
+    }
+  ],
+  "top_error_clusters": [
+    {
+      "sig_id": "f6117b2429",
+      "signature": "ConnectionError|repo.py:fetch_batch>db.py:connect",
+      "exc_type": "ConnectionError",
+      "top_frame": "db.py:connect",
+      "count": 62,
+      "services": {
+        "worker": 62
+      },
+      "example_message": "could not connect to db-primary:<NUM> after <NUM> attempts",
+      "first_seen": "2026-12-01T08:17:23.441000+00:00",
+      "last_seen": "2026-12-01T11:45:07.038000+00:00"
+    },
+    {
+      "sig_id": "cfc5540a2e",
+      "signature": "KeyError|pipeline.py:run>transform.py:normalize_row",
+      "exc_type": "KeyError",
+      "top_frame": "transform.py:normalize_row",
+      "count": 54,
+      "services": {
+        "worker": 54
+      },
+      "example_message": "'customer_id'",
+      "first_seen": "2026-12-01T08:34:41.405000+00:00",
+      "last_seen": "2026-12-01T11:58:00.308000+00:00"
+    },
+    {
+      "sig_id": "9c0c1db2b2",
+      "signature": "TimeoutError|render.py:export_pdf>http.py:post",
+      "exc_type": "TimeoutError",
+      "top_frame": "http.py:post",
+      "count": 42,
+      "services": {
+        "worker": 42
+      },
+      "example_message": "upstream render-svc timed out after <NUM>s",
+      "first_seen": "2026-12-01T09:35:01.237000+00:00",
+      "last_seen": "2026-12-01T09:41:42.478000+00:00"
+    },
+    {
+      "sig_id": "9b188a130a",
+      "signature": "ZeroDivisionError|pipeline.py:run>metrics.py:ratio",
+      "exc_type": "ZeroDivisionError",
+      "top_frame": "metrics.py:ratio",
+      "count": 8,
+      "services": {
+        "worker": 8
+      },
+      "example_message": "division by zero",
+      "first_seen": "2026-12-01T08:20:13.748000+00:00",
+      "last_seen": "2026-12-01T11:17:37.399000+00:00"
+    },
+    {
+      "sig_id": "b54b1ee030",
+      "signature": "KeyError|main.py:bootstrap>config.py:load",
+      "exc_type": "KeyError",
+      "top_frame": "config.py:load",
+      "count": 4,
+      "services": {
+        "worker": 4
+      },
+      "example_message": "'FEATURE_FLAGS'",
+      "first_seen": "2026-12-01T10:32:12.526000+00:00",
+      "last_seen": "2026-12-01T11:53:32.548000+00:00"
+    }
+  ],
+  "evaluation": {
+    "templates": {
+      "grouping_accuracy": 0.993,
+      "ari": 0.9999,
+      "nmi": 0.9993,
+      "n_pred_templates": 25,
+      "n_true_templates": 26
+    },
+    "traceback_clusters": {
+      "homogeneity": 1.0,
+      "completeness": 1.0,
+      "v_measure": 1.0,
+      "n_pred": 5,
+      "n_true": 5
+    },
+    "spikes": {
+      "alerts": 12,
+      "truth_events": 9,
+      "true_positive_alerts": 10,
+      "false_positive_alerts": 2,
+      "detected_events": 9,
+      "precision": 0.8333,
+      "recall": 1.0,
+      "f1": 0.9091,
+      "mean_delay_min": 0.44,
+      "missed": [],
+      "false_positives": [
+        "billing-svc@2026-12-01T11:16:00+00:00",
+        "api-gateway@2026-12-01T11:44:00+00:00"
+      ]
+    },
+    "incidents": {
+      "detected_incidents": 7,
+      "truth_incidents": 6,
+      "incident_recall": 1.0,
+      "incident_precision": 0.8571,
+      "exact_service_set_rate": 0.8333
+    }
+  }
+}
